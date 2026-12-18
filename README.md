@@ -1,7 +1,7 @@
 # TrackMe for Splunk SOAR
 
 Publisher: TrackMe Limited <br>
-Connector Version: 2.0.0 <br>
+Connector Version: 3.0.0 <br>
 Product Vendor: TrackMe Limited <br>
 Product Name: TrackMe <br>
 Minimum Product Version: 7.0.0
